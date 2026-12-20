@@ -1,0 +1,1380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>P. Alam Technologies — Electronic Components, Gadgets & Global Trade</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    /* Safe reset scoped for WordPress embedding */
+    body {
+      margin: 0;
+      padding: 0;
+      background: #f8fafc;
+    }
+
+    /* Paste everything from .pat-wrap downward into a WordPress Custom HTML block */
+    .pat-wrap {
+      --pat-navy: #0b1f3a;
+      --pat-navy-deep: #071426;
+      --pat-blue: #1d63ed;
+      --pat-blue-hover: #174ec2;
+      --pat-cyan: #38bdf8;
+      --pat-bg: #f8fafc;
+      --pat-surface: #ffffff;
+      --pat-border: #e2e8f0;
+      --pat-text: #0f172a;
+      --pat-muted: #475569;
+      --pat-radius: 14px;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      color: var(--pat-text);
+      background: var(--pat-bg);
+      line-height: 1.6;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .pat-wrap *,
+    .pat-wrap *::before,
+    .pat-wrap *::after {
+      box-sizing: border-box;
+    }
+
+    .pat-wrap a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .pat-container {
+      width: 100%;
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Header / Navbar */
+    .pat-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--pat-border);
+    }
+
+    .pat-nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 72px;
+      gap: 16px;
+    }
+
+    .pat-brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .pat-logo-img {
+      width: 44px;
+      height: 44px;
+      border-radius: 10px;
+      object-fit: cover;
+      border: 1px solid var(--pat-border);
+      background: var(--pat-navy);
+      flex-shrink: 0;
+    }
+
+    .pat-logo-fallback {
+      display: none;
+      width: 44px;
+      height: 44px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--pat-navy), var(--pat-blue));
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 16px;
+      align-items: center;
+      justify-content: center;
+      letter-spacing: -0.02em;
+      flex-shrink: 0;
+    }
+
+    .pat-brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.2;
+    }
+
+    .pat-brand-name {
+      font-size: 17px;
+      font-weight: 800;
+      color: var(--pat-navy);
+      letter-spacing: -0.02em;
+      white-space: nowrap;
+    }
+
+    .pat-brand-sub {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--pat-blue);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    .pat-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .pat-links a {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--pat-muted);
+      transition: color 0.2s ease;
+    }
+
+    .pat-links a:hover {
+      color: var(--pat-blue);
+    }
+
+    .pat-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 20px;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      border: none;
+      transition: transform 0.15s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .pat-btn:active {
+      transform: translateY(1px);
+    }
+
+    .pat-btn-primary {
+      background: var(--pat-blue);
+      color: #ffffff !important;
+      box-shadow: 0 4px 14px rgba(29, 99, 237, 0.28);
+    }
+
+    .pat-btn-primary:hover {
+      background: var(--pat-blue-hover);
+      box-shadow: 0 6px 20px rgba(29, 99, 237, 0.36);
+    }
+
+    .pat-btn-outline {
+      background: rgba(255, 255, 255, 0.12);
+      color: #ffffff !important;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      backdrop-filter: blur(6px);
+    }
+
+    .pat-btn-outline:hover {
+      background: rgba(255, 255, 255, 0.22);
+    }
+
+    .pat-btn-dark {
+      background: var(--pat-navy);
+      color: #ffffff !important;
+    }
+
+    .pat-btn-dark:hover {
+      background: #14325c;
+    }
+
+    .pat-btn-wa {
+      background: #16a34a;
+      color: #ffffff !important;
+    }
+
+    .pat-btn-wa:hover {
+      background: #15803d;
+    }
+
+    .pat-menu-btn {
+      display: none;
+      background: transparent;
+      border: 1px solid var(--pat-border);
+      border-radius: 8px;
+      width: 40px;
+      height: 40px;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      color: var(--pat-navy);
+    }
+
+    .pat-mobile-menu {
+      display: none;
+      flex-direction: column;
+      gap: 6px;
+      padding: 12px 20px 20px;
+      border-top: 1px solid var(--pat-border);
+      background: #ffffff;
+    }
+
+    .pat-mobile-menu.open {
+      display: flex;
+    }
+
+    .pat-mobile-menu a {
+      padding: 10px 12px;
+      border-radius: 8px;
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--pat-navy);
+    }
+
+    .pat-mobile-menu a:hover {
+      background: #f1f5f9;
+    }
+
+    /* Hero Section */
+    .pat-hero {
+      position: relative;
+      background:
+        linear-gradient(125deg, rgba(7, 20, 38, 0.92) 0%, rgba(11, 31, 58, 0.84) 55%, rgba(29, 99, 237, 0.72) 100%),
+        radial-gradient(circle at 80% 20%, rgba(56, 189, 248, 0.35), transparent 55%),
+        var(--pat-navy-deep);
+      color: #ffffff;
+      padding: 88px 0 84px;
+      overflow: hidden;
+    }
+
+    .pat-hero-bg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      opacity: 0.28;
+      pointer-events: none;
+    }
+
+    .pat-hero-grid {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .pat-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.16);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      color: #bae6fd;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+
+    .pat-hero h1 {
+      margin: 0 0 18px;
+      font-size: clamp(32px, 4.6vw, 52px);
+      line-height: 1.1;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      color: #ffffff;
+    }
+
+    .pat-hero h1 span {
+      background: linear-gradient(90deg, #7dd3fc, #38bdf8);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .pat-hero p {
+      margin: 0 0 28px;
+      font-size: clamp(15px, 1.8vw, 18px);
+      color: #dbeafe;
+      max-width: 580px;
+    }
+
+    .pat-hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .pat-hero-panel {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      border-radius: 18px;
+      padding: 26px;
+      backdrop-filter: blur(10px);
+    }
+
+    .pat-hero-panel h3 {
+      margin: 0 0 14px;
+      font-size: 15px;
+      font-weight: 700;
+      color: #e0f2fe;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .pat-highlight-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .pat-highlight-list li {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 14px;
+      color: #f8fafc;
+      font-weight: 500;
+    }
+
+    .pat-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--pat-cyan);
+      flex-shrink: 0;
+      box-shadow: 0 0 0 4px rgba(56, 189, 248, 0.22);
+    }
+
+    /* Section Defaults */
+    .pat-section {
+      padding: 72px 0;
+    }
+
+    .pat-section-alt {
+      background: #ffffff;
+      border-top: 1px solid var(--pat-border);
+      border-bottom: 1px solid var(--pat-border);
+    }
+
+    .pat-section-head {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 44px;
+    }
+
+    .pat-eyebrow {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--pat-blue);
+      margin-bottom: 8px;
+    }
+
+    .pat-section-head h2 {
+      margin: 0 0 12px;
+      font-size: clamp(26px, 3.2vw, 36px);
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      color: var(--pat-navy);
+      line-height: 1.2;
+    }
+
+    .pat-section-head p {
+      margin: 0;
+      color: var(--pat-muted);
+      font-size: 15.5px;
+    }
+
+    /* Offerings Grid */
+    .pat-services-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+
+    .pat-service-card {
+      background: #ffffff;
+      border: 1px solid var(--pat-border);
+      border-radius: var(--pat-radius);
+      padding: 24px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+
+    .pat-service-card:hover {
+      transform: translateY(-4px);
+      border-color: #93c5fd;
+      box-shadow: 0 12px 28px rgba(11, 31, 58, 0.08);
+    }
+
+    .pat-icon-box {
+      width: 46px;
+      height: 46px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #eff6ff, #dbeafe);
+      color: var(--pat-blue);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 16px;
+    }
+
+    .pat-service-card h3 {
+      margin: 0 0 8px;
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--pat-navy);
+    }
+
+    .pat-service-card p {
+      margin: 0;
+      font-size: 14px;
+      color: var(--pat-muted);
+      line-height: 1.55;
+    }
+
+    /* Filter Tabs */
+    .pat-tabs {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 32px;
+    }
+
+    .pat-tab {
+      background: #ffffff;
+      color: var(--pat-muted);
+      border: 1px solid var(--pat-border);
+      padding: 9px 18px;
+      border-radius: 999px;
+      font-size: 13.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .pat-tab:hover {
+      border-color: var(--pat-blue);
+      color: var(--pat-blue);
+    }
+
+    .pat-tab.active {
+      background: var(--pat-navy);
+      color: #ffffff;
+      border-color: var(--pat-navy);
+    }
+
+    /* Products Grid */
+    .pat-products-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
+
+    .pat-product-card {
+      background: #ffffff;
+      border: 1px solid var(--pat-border);
+      border-radius: 16px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .pat-product-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 14px 32px rgba(11, 31, 58, 0.09);
+    }
+
+    .pat-product-visual {
+      position: relative;
+      padding: 28px 24px;
+      min-height: 170px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      color: #ffffff;
+    }
+
+    .pat-visual-watch {
+      background: linear-gradient(135deg, #0b1f3a 0%, #1d63ed 65%, #38bdf8 100%);
+    }
+
+    .pat-visual-headset {
+      background: linear-gradient(135deg, #1e1b4b 0%, #4c1d95 55%, #7c3aed 100%);
+    }
+
+    .pat-pill {
+      align-self: flex-start;
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      background: rgba(255, 255, 255, 0.18);
+      backdrop-filter: blur(4px);
+    }
+
+    .pat-product-visual h3 {
+      margin: 18px 0 4px;
+      font-size: 22px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: #ffffff;
+    }
+
+    .pat-product-visual span {
+      font-size: 13px;
+      color: rgba(255, 255, 255, 0.85);
+    }
+
+    .pat-product-body {
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .pat-price-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .pat-price {
+      font-size: 24px;
+      font-weight: 800;
+      color: var(--pat-navy);
+    }
+
+    .pat-shipping {
+      font-size: 12px;
+      font-weight: 600;
+      color: #15803d;
+      background: #dcfce7;
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    .pat-offer {
+      font-size: 12px;
+      font-weight: 600;
+      color: #6d28d9;
+      background: #ede9fe;
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    .pat-feature-list {
+      margin: 0 0 22px;
+      padding-left: 18px;
+      color: var(--pat-muted);
+      font-size: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      flex: 1;
+    }
+
+    /* About / Trust Split */
+    .pat-about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .pat-about-card {
+      background: linear-gradient(145deg, var(--pat-navy), #123463);
+      color: #ffffff;
+      border-radius: 18px;
+      padding: 36px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .pat-about-card h3 {
+      margin: 0 0 12px;
+      font-size: 22px;
+      font-weight: 800;
+      color: #ffffff;
+    }
+
+    .pat-about-card p {
+      margin: 0 0 20px;
+      color: #dbeafe;
+      font-size: 15px;
+    }
+
+    .pat-about-points {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    .pat-stat-box {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 12px;
+      padding: 14px;
+    }
+
+    .pat-stat-box strong {
+      display: block;
+      font-size: 14px;
+      font-weight: 700;
+      color: #7dd3fc;
+      margin-bottom: 2px;
+    }
+
+    .pat-stat-box span {
+      font-size: 12.5px;
+      color: #e2e8f0;
+    }
+
+    /* Contact Section */
+    .pat-contact-grid {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 32px;
+      align-items: start;
+    }
+
+    .pat-contact-info {
+      background: #ffffff;
+      border: 1px solid var(--pat-border);
+      border-radius: 16px;
+      padding: 28px;
+    }
+
+    .pat-contact-info h3 {
+      margin: 0 0 10px;
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--pat-navy);
+    }
+
+    .pat-contact-info p {
+      margin: 0 0 22px;
+      font-size: 14.5px;
+      color: var(--pat-muted);
+    }
+
+    .pat-info-item {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 14px;
+      border-radius: 12px;
+      background: #f8fafc;
+      border: 1px solid var(--pat-border);
+      margin-bottom: 12px;
+    }
+
+    .pat-info-item strong {
+      display: block;
+      font-size: 13px;
+      color: var(--pat-muted);
+      font-weight: 600;
+    }
+
+    .pat-info-item a,
+    .pat-info-item span {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--pat-navy);
+    }
+
+    .pat-info-item a:hover {
+      color: var(--pat-blue);
+    }
+
+    .pat-form-card {
+      background: #ffffff;
+      border: 1px solid var(--pat-border);
+      border-radius: 16px;
+      padding: 28px;
+    }
+
+    .pat-form-card h3 {
+      margin: 0 0 6px;
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--pat-navy);
+    }
+
+    .pat-form-card > p {
+      margin: 0 0 20px;
+      font-size: 14px;
+      color: var(--pat-muted);
+    }
+
+    .pat-field {
+      margin-bottom: 14px;
+    }
+
+    .pat-field label {
+      display: block;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--pat-navy);
+      margin-bottom: 6px;
+    }
+
+    .pat-field input,
+    .pat-field select,
+    .pat-field textarea {
+      width: 100%;
+      padding: 11px 14px;
+      border: 1px solid #cbd5e1;
+      border-radius: 10px;
+      font-family: inherit;
+      font-size: 14px;
+      color: var(--pat-text);
+      background: #f8fafc;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+    }
+
+    .pat-field input:focus,
+    .pat-field select:focus,
+    .pat-field textarea:focus {
+      outline: none;
+      border-color: var(--pat-blue);
+      background: #ffffff;
+      box-shadow: 0 0 0 3px rgba(29, 99, 237, 0.14);
+    }
+
+    .pat-form-note {
+      margin-top: 12px;
+      font-size: 12.5px;
+      color: var(--pat-muted);
+      text-align: center;
+    }
+
+    .pat-toast {
+      display: none;
+      margin-top: 12px;
+      padding: 10px 14px;
+      border-radius: 10px;
+      background: #dcfce7;
+      color: #166534;
+      font-size: 13px;
+      font-weight: 600;
+      text-align: center;
+    }
+
+    .pat-toast.show {
+      display: block;
+    }
+
+    /* Footer */
+    .pat-footer {
+      background: var(--pat-navy-deep);
+      color: #cbd5e1;
+      padding: 40px 0 28px;
+    }
+
+    .pat-footer-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 20px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .pat-footer-brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .pat-footer-brand strong {
+      display: block;
+      font-size: 16px;
+      color: #ffffff;
+    }
+
+    .pat-footer-brand span {
+      font-size: 12.5px;
+      color: #94a3b8;
+    }
+
+    .pat-footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      font-size: 13.5px;
+      font-weight: 500;
+    }
+
+    .pat-footer-links a:hover {
+      color: var(--pat-cyan);
+    }
+
+    .pat-footer-bottom {
+      padding-top: 20px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 12.5px;
+      color: #94a3b8;
+    }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 980px) {
+      .pat-services-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .pat-hero-grid,
+      .pat-about-grid,
+      .pat-contact-grid {
+        grid-template-columns: 1fr;
+      }
+      .pat-hero {
+        padding: 64px 0;
+      }
+    }
+
+    @media (max-width: 760px) {
+      .pat-links,
+      .pat-nav-cta {
+        display: none;
+      }
+      .pat-menu-btn {
+        display: inline-flex;
+      }
+      .pat-products-grid {
+        grid-template-columns: 1fr;
+      }
+      .pat-section {
+        padding: 52px 0;
+      }
+    }
+
+    @media (max-width: 520px) {
+      .pat-services-grid,
+      .pat-about-points {
+        grid-template-columns: 1fr;
+      }
+      .pat-hero-actions .pat-btn {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<div class="pat-wrap" id="pat-top">
+  <!-- Header -->
+  <header class="pat-header">
+    <div class="pat-container pat-nav">
+      <a href="#pat-top" class="pat-brand">
+        <!-- Tip: Download your logo from Facebook, upload to WordPress Media Library, and replace the src URL below -->
+        <img
+          src="https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-1/802597936_122144084775147723_4906223940568943164_n.jpg?stp=dst-jpg_tt6&cstp=mx1254x1254&ctp=s200x200&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=2d3e12&_nc_ohc=7yPMRCeol7EQ7kNvwEWcve0&_nc_oc=Adoqyc0JJq8vxLfrRmgE8mQSRLZflQD15mb1z9VI7anIdlC3nqAvEW-RG3xwY7cAk3s&_nc_zt=24&_nc_ht=scontent-ord5-2.xx&_nc_gid=Bx0yh6Mw5W7_NA51YtUTFA&_nc_ss=72389&oh=00_AQWCKVEmubYm_OVejQuSX-63czdHozHqAy78D73N9ZNuQw&oe=6B2DF2A1"
+          alt="P. Alam Technologies Logo"
+          class="pat-logo-img"
+          onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"
+        />
+        <span class="pat-logo-fallback" aria-hidden="true">PA</span>
+        <span class="pat-brand-text">
+          <span class="pat-brand-name">P. Alam Technologies</span>
+          <span class="pat-brand-sub">Electronics &amp; Global Trade</span>
+        </span>
+      </a>
+
+      <ul class="pat-links">
+        <li><a href="#pat-offerings">Offerings</a></li>
+        <li><a href="#pat-products">Products</a></li>
+        <li><a href="#pat-about">About</a></li>
+        <li><a href="#pat-contact">Contact</a></li>
+      </ul>
+
+      <a
+        href="https://wa.me/8801871280641?text=Hello%20P.%20Alam%20Technologies%2C%20I%20would%20like%20to%20inquire%20about%20your%20products."
+        target="_blank"
+        rel="noopener noreferrer"
+        class="pat-btn pat-btn-primary pat-nav-cta"
+      >
+        WhatsApp Us
+      </a>
+
+      <button type="button" class="pat-menu-btn" id="patMenuBtn" aria-label="Toggle Menu" aria-expanded="false">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+
+    <nav class="pat-mobile-menu" id="patMobileMenu" aria-label="Mobile Navigation">
+      <a href="#pat-offerings">Offerings</a>
+      <a href="#pat-products">Products</a>
+      <a href="#pat-about">About</a>
+      <a href="#pat-contact">Contact</a>
+      <a
+        href="https://wa.me/8801871280641?text=Hello%20P.%20Alam%20Technologies%2C%20I%20would%20like%20to%20inquire%20about%20your%20products."
+        target="_blank"
+        rel="noopener noreferrer"
+        class="pat-btn pat-btn-primary"
+      >
+        Chat on WhatsApp
+      </a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="pat-hero">
+    <!-- Tip: Download your cover image from Facebook, upload to WordPress Media Library, and replace the src URL below -->
+    <img
+      src="https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/802019722_122144085087147723_5737924427192941736_n.png?stp=dst-png&cstp=mx2056x765&ctp=s960x960&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cc71e4&_nc_ohc=y_hOk9gTRaQQ7kNvwGOETYn&_nc_oc=AdqpwElcytoHLi17B7Xje8a1PeQXxBVzgJa_I-TMogulFb2PKiJiARLz6pQCc1EMebg&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=Bx0yh6Mw5W7_NA51YtUTFA&_nc_ss=72389&oh=00_AQVI1cKxVDsirK6OodMRPRnQmRx-jvfbbLXeRZETBeM62g&oe=6B2DD1C0"
+      alt=""
+      class="pat-hero-bg"
+      onerror="this.style.display='none';"
+    />
+    <div class="pat-container pat-hero-grid">
+      <div>
+        <span class="pat-badge">Electronics Store • Import / Export</span>
+        <h1>Your Trusted Partner in <span>Electronics &amp; Beyond</span></h1>
+        <p>
+          Here you will find new and advanced electronic gadgets, instruments, components,
+          modules, and tools—backed by global trade and direct WhatsApp ordering.
+        </p>
+        <div class="pat-hero-actions">
+          <a href="#pat-products" class="pat-btn pat-btn-primary">Browse Featured Products</a>
+          <a
+            href="https://www.facebook.com/people/P-Alam-Technologies/61584431717566/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="pat-btn pat-btn-outline"
+          >
+            Visit Facebook Page
+          </a>
+        </div>
+      </div>
+
+      <aside class="pat-hero-panel" aria-label="What We Offer">
+        <h3>Core Focus Areas</h3>
+        <ul class="pat-highlight-list">
+          <li><span class="pat-dot"></span>Electronic Components &amp; Modules</li>
+          <li><span class="pat-dot"></span>Precision Instruments &amp; Tools</li>
+          <li><span class="pat-dot"></span>Smart Fitness Wearables &amp; Gaming Gear</li>
+          <li><span class="pat-dot"></span>Import / Export &amp; Global Trade</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Core Offerings -->
+  <section class="pat-section" id="pat-offerings">
+    <div class="pat-container">
+      <div class="pat-section-head">
+        <span class="pat-eyebrow">What We Do</span>
+        <h2>Electronic Components &amp; Modern Technology</h2>
+        <p>
+          From everyday smart gadgets to specialized components and international sourcing,
+          P. Alam Technologies connects you with modern electronics.
+        </p>
+      </div>
+
+      <div class="pat-services-grid">
+        <article class="pat-service-card">
+          <div class="pat-icon-box" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="4" y="4" width="16" height="16" rx="2"></rect>
+              <rect x="9" y="9" width="6" height="6"></rect>
+              <line x1="9" y1="1" x2="9" y2="4"></line>
+              <line x1="15" y1="1" x2="15" y2="4"></line>
+              <line x1="9" y1="20" x2="9" y2="23"></line>
+              <line x1="15" y1="20" x2="15" y2="23"></line>
+              <line x1="20" y1="9" x2="23" y2="9"></line>
+              <line x1="20" y1="14" x2="23" y2="14"></line>
+              <line x1="1" y1="9" x2="4" y2="9"></line>
+              <line x1="1" y1="14" x2="4" y2="14"></line>
+            </svg>
+          </div>
+          <h3>Components &amp; Modules</h3>
+          <p>Electronic components and modular parts tailored for makers, technicians, and modern hardware setups.</p>
+        </article>
+
+        <article class="pat-service-card">
+          <div class="pat-icon-box" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+            </svg>
+          </div>
+          <h3>Instruments &amp; Tools</h3>
+          <p>New and advanced electronic instruments and diagnostic tools designed for reliable daily performance.</p>
+        </article>
+
+        <article class="pat-service-card">
+          <div class="pat-icon-box" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="6" y="3" width="12" height="18" rx="4"></rect>
+              <line x1="12" y1="17" x2="12" y2="17.01"></line>
+              <circle cx="12" cy="10" r="2.5"></circle>
+            </svg>
+          </div>
+          <h3>Smart Gadgets &amp; Gaming</h3>
+          <p>Next-gen smart fitness watches and premium gaming headsets built for active lifestyles and immersive play.</p>
+        </article>
+
+        <article class="pat-service-card">
+          <div class="pat-icon-box" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="2" y1="12" x2="22" y2="12"></line>
+              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+            </svg>
+          </div>
+          <h3>Import / Export &amp; Trade</h3>
+          <p>Global sourcing and trade services bringing quality electronics and equipment across borders.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Products -->
+  <section class="pat-section pat-section-alt" id="pat-products">
+    <div class="pat-container">
+      <div class="pat-section-head">
+        <span class="pat-eyebrow">Featured Showcase</span>
+        <h2>Latest Tech Arrivals</h2>
+        <p>Filter by category and reach out directly on WhatsApp to check stock or place an order.</p>
+      </div>
+
+      <div class="pat-tabs" role="tablist" aria-label="Product Categories">
+        <button type="button" class="pat-tab active" data-filter="all" role="tab" aria-selected="true">All Products</button>
+        <button type="button" class="pat-tab" data-filter="wearables" role="tab" aria-selected="false">Smart Wearables</button>
+        <button type="button" class="pat-tab" data-filter="gaming" role="tab" aria-selected="false">Gaming Audio</button>
+      </div>
+
+      <div class="pat-products-grid" id="patProductsGrid">
+        <!-- Product 1: Huawei Smart Watch -->
+        <article class="pat-product-card" data-category="wearables">
+          <div class="pat-product-visual pat-visual-watch">
+            <span class="pat-pill">Wearables</span>
+            <div>
+              <h3>Huawei Smart Watch</h3>
+              <span>Next-Gen Smart Fitness Watch</span>
+            </div>
+          </div>
+          <div class="pat-product-body">
+            <div class="pat-price-row">
+              <span class="pat-price">$199.99</span>
+              <span class="pat-shipping">Free Worldwide Shipping</span>
+            </div>
+            <ul class="pat-feature-list">
+              <li>100+ sports modes for versatile fitness tracking</li>
+              <li>Continuous heart rate monitoring &amp; sleep tracking</li>
+              <li>5ATM water resistance with long battery life</li>
+              <li>22mm quick-release silicone band in multiple colors</li>
+            </ul>
+            <a
+              href="https://wa.me/8801871280641?text=Hello%20P.%20Alam%20Technologies%2C%20I%20am%20interested%20in%20the%20Huawei%20Smart%20Watch%20(%24199.99)."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="pat-btn pat-btn-primary"
+            >
+              Order on WhatsApp
+            </a>
+          </div>
+        </article>
+
+        <!-- Product 2: Audege AJ650 -->
+        <article class="pat-product-card" data-category="gaming">
+          <div class="pat-product-visual pat-visual-headset">
+            <span class="pat-pill">Gaming Audio</span>
+            <div>
+              <h3>Audege AJ650</h3>
+              <span>Premium Gaming Headset</span>
+            </div>
+          </div>
+          <div class="pat-product-body">
+            <div class="pat-price-row">
+              <span class="pat-price">Ask for Price</span>
+              <span class="pat-offer">Special Offer</span>
+            </div>
+            <ul class="pat-feature-list">
+              <li>Power Your Play — Unleash the Beast gaming audio design</li>
+              <li>Built for immersive, comfortable gaming sessions</li>
+              <li>Available for direct inquiry and ordering</li>
+              <li>Check latest pricing and color availability via WhatsApp</li>
+            </ul>
+            <a
+              href="https://wa.me/8801871280641?text=Hello%20P.%20Alam%20Technologies%2C%20please%20share%20the%20price%20and%20details%20for%20the%20Audege%20AJ650%20Premium%20Gaming%20Headset."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="pat-btn pat-btn-dark"
+            >
+              Inquire on WhatsApp
+            </a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="pat-section" id="pat-about">
+    <div class="pat-container pat-about-grid">
+      <div>
+        <span class="pat-eyebrow">About Us</span>
+        <h2 style="margin:0 0 14px; font-size:clamp(26px, 3vw, 34px); font-weight:800; color:#0b1f3a; line-height:1.2; letter-spacing:-0.02em;">
+          Bringing Advanced Electronics &amp; Global Trade Together
+        </h2>
+        <p style="margin:0 0 16px; color:#475569; font-size:15.5px;">
+          At <strong>P. Alam Technologies</strong>, our focus is simple: deliver new and advanced
+          electronic gadgets, instruments, components, and tools with straightforward, responsive service.
+        </p>
+        <p style="margin:0 0 24px; color:#475569; font-size:15.5px;">
+          Whether you are looking for a smart fitness watch, a gaming headset, or global import/export
+          sourcing for electronic modules, you can reach us directly on WhatsApp or follow our latest
+          drops on Facebook.
+        </p>
+        <a href="#pat-contact" class="pat-btn pat-btn-primary">Get in Touch</a>
+      </div>
+
+      <div class="pat-about-card">
+        <h3>P. Alam Technologies</h3>
+        <p>Electronic Components &amp; Technology — Your Trusted Partner in Electronics &amp; Beyond.</p>
+        <div class="pat-about-points">
+          <div class="pat-stat-box">
+            <strong>Direct Ordering</strong>
+            <span>Fast inquiries via WhatsApp</span>
+          </div>
+          <div class="pat-stat-box">
+            <strong>Global Trade</strong>
+            <span>Import &amp; export electronics</span>
+          </div>
+          <div class="pat-stat-box">
+            <strong>Modern Gear</strong>
+            <span>Gadgets, wearables &amp; tools</span>
+          </div>
+          <div class="pat-stat-box">
+            <strong>Components</strong>
+            <span>Modules &amp; instruments</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="pat-section pat-section-alt" id="pat-contact">
+    <div class="pat-container">
+      <div class="pat-section-head">
+        <span class="pat-eyebrow">Contact Us</span>
+        <h2>Start an Inquiry or Order</h2>
+        <p>Message us directly on WhatsApp or send your inquiry using the quick form below.</p>
+      </div>
+
+      <div class="pat-contact-grid">
+        <div class="pat-contact-info">
+          <h3>Connect With Us</h3>
+          <p>Reach out anytime for product prices, bulk component sourcing, or import/export requests.</p>
+
+          <div class="pat-info-item">
+            <div class="pat-icon-box" style="margin:0; flex-shrink:0; background:#dcfce7; color:#15803d;" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+              </svg>
+            </div>
+            <div>
+              <strong>WhatsApp</strong>
+              <a href="https://wa.me/8801871280641" target="_blank" rel="noopener noreferrer">+880 1871-280641</a>
+            </div>
+          </div>
+
+          <div class="pat-info-item">
+            <div class="pat-icon-box" style="margin:0; flex-shrink:0;" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+              </svg>
+            </div>
+            <div>
+              <strong>Facebook Page</strong>
+              <a href="https://www.facebook.com/people/P-Alam-Technologies/61584431717566/" target="_blank" rel="noopener noreferrer">P. Alam Technologies</a>
+            </div>
+          </div>
+
+          <div class="pat-info-item">
+            <div class="pat-icon-box" style="margin:0; flex-shrink:0;" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="7" width="20" height="14" rx="2"></rect>
+                <path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"></path>
+              </svg>
+            </div>
+            <div>
+              <strong>Category</strong>
+              <span>Electronics Store</span>
+            </div>
+          </div>
+        </div>
+
+        <form class="pat-form-card" id="patInquiryForm">
+          <h3>Quick WhatsApp Inquiry</h3>
+          <p>Fill out your details and launch a ready-to-send message directly on WhatsApp.</p>
+
+          <div class="pat-field">
+            <label for="patName">Your Name</label>
+            <input type="text" id="patName" name="name" placeholder="Enter your full name" required />
+          </div>
+
+          <div class="pat-field">
+            <label for="patTopic">Interested In</label>
+            <select id="patTopic" name="topic">
+              <option value="Huawei Smart Watch ($199.99)">Huawei Smart Watch ($199.99)</option>
+              <option value="Audege AJ650 Gaming Headset">Audege AJ650 Gaming Headset</option>
+              <option value="Electronic Components & Modules">Electronic Components &amp; Modules</option>
+              <option value="Import / Export & Global Trade">Import / Export &amp; Global Trade</option>
+              <option value="General Inquiry">General Inquiry</option>
+            </select>
+          </div>
+
+          <div class="pat-field">
+            <label for="patMessage">Message</label>
+            <textarea id="patMessage" name="message" rows="3" placeholder="Ask about pricing, quantity, or shipping..." required></textarea>
+          </div>
+
+          <button type="submit" class="pat-btn pat-btn-wa" style="width:100%;">
+            Send Inquiry via WhatsApp
+          </button>
+
+          <div class="pat-toast" id="patToast" role="status" aria-live="polite">
+            WhatsApp message prepared! Opening chat window...
+          </div>
+          <p class="pat-form-note">No account needed — sends directly to +880 1871-280641.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="pat-footer">
+    <div class="pat-container">
+      <div class="pat-footer-top">
+        <div class="pat-footer-brand">
+          <span class="pat-logo-fallback" style="display:flex;" aria-hidden="true">PA</span>
+          <div>
+            <strong>P. Alam Technologies</strong>
+            <span>Electronic Components, Gadgets &amp; Global Trade</span>
+          </div>
+        </div>
+
+        <div class="pat-footer-links">
+          <a href="#pat-offerings">Offerings</a>
+          <a href="#pat-products">Products</a>
+          <a href="#pat-about">About</a>
+          <a href="https://wa.me/8801871280641" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+          <a href="https://www.facebook.com/people/P-Alam-Technologies/61584431717566/" target="_blank" rel="noopener noreferrer">Facebook</a>
+        </div>
+      </div>
+
+      <div class="pat-footer-bottom">
+        <span>&copy; 2026 P. Alam Technologies. All rights reserved.</span>
+        <span>Your Trusted Partner in Electronics &amp; Beyond.</span>
+      </div>
+    </div>
+  </footer>
+</div>
+
+<script>
+  (function () {
+    // Mobile menu toggle
+    var menuBtn = document.getElementById('patMenuBtn');
+    var mobileMenu = document.getElementById('patMobileMenu');
+    if (menuBtn && mobileMenu) {
+      menuBtn.addEventListener('click', function () {
+        var isOpen = mobileMenu.classList.toggle('open');
+        menuBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      });
+
+      var mobileLinks = mobileMenu.querySelectorAll('a');
+      for (var i = 0; i < mobileLinks.length; i++) {
+        mobileLinks[i].addEventListener('click', function () {
+          mobileMenu.classList.remove('open');
+          menuBtn.setAttribute('aria-expanded', 'false');
+        });
+      }
+    }
+
+    // Product category filter tabs
+    var tabs = document.querySelectorAll('.pat-tab');
+    var cards = document.querySelectorAll('.pat-product-card');
+    for (var t = 0; t < tabs.length; t++) {
+      tabs[t].addEventListener('click', function () {
+        var filter = this.getAttribute('data-filter');
+        for (var j = 0; j < tabs.length; j++) {
+          tabs[j].classList.remove('active');
+          tabs[j].setAttribute('aria-selected', 'false');
+        }
+        this.classList.add('active');
+        this.setAttribute('aria-selected', 'true');
+
+        for (var c = 0; c < cards.length; c++) {
+          var category = cards[c].getAttribute('data-category');
+          if (filter === 'all' || category === filter) {
+            cards[c].style.display = 'flex';
+          } else {
+            cards[c].style.display = 'none';
+          }
+        }
+      });
+    }
+
+    // Quick WhatsApp Inquiry Form
+    var form = document.getElementById('patInquiryForm');
+    var toast = document.getElementById('patToast');
+    if (form) {
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var name = document.getElementById('patName').value.trim();
+        var topic = document.getElementById('patTopic').value;
+        var msg = document.getElementById('patMessage').value.trim();
+        var text = 'Hello P. Alam Technologies,\n'
+          + 'Name: ' + name + '\n'
+          + 'Interested in: ' + topic + '\n'
+          + 'Message: ' + msg;
+        var waUrl = 'https://wa.me/8801871280641?text=' + encodeURIComponent(text);
+        if (toast) {
+          toast.classList.add('show');
+          setTimeout(function () { toast.classList.remove('show'); }, 4500);
+        }
+        window.open(waUrl, '_blank', 'noopener,noreferrer');
+      });
+    }
+  })();
+</script>
+
+</body>
+</html>
